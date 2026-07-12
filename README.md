@@ -8,3 +8,5 @@ A lightweight anti-cheat tool designed to prevent cheating in third-person games
 2. It will automatically download and start Malkavia
 
 **Note:** This tool requires administrator privileges to function properly.
+
+s
